@@ -79,7 +79,75 @@ Present the endorsed angle in the writer's words, including the reader's shift f
 
 After endorsement and the framework decision, update the article's existing files in place. Follow #74's lowercase convention for new files. Coordinate legacy names with #70 and avoid parallel copies.
 
-- In `idea.md` under `## Angle`, record the endorsed reframe in the writer's language. Keep it slim. Include `[Research and source notes](./outline.md#sources)` as a relative link in that file.
-- In `outline.md`, include `[Article angle](./idea.md#angle)` and place linked research stories under `## Sources`. Label firsthand accounts **Writer interview** and separate documented findings from inference.
+#### Editorial Brief template for `idea.md`
+
+Use plain Markdown without frontmatter. Keep the headings below in this order so downstream skills can find each decision. Replace prompts with concise prose in the writer’s language. Keep the brief readable in one sitting. If a point is unresolved, say what is unknown. Never invent experience, urgency or novelty to fill a section.
+
+```markdown
+# [Working article title]
+
+## Idea
+
+[State the endorsed argument in one or two sentences.]
+
+## Reader
+
+[Describe a specific reader, the problem they face and why they care.]
+
+## Reframe
+
+### From
+
+[What does the reader believe today, and what do they do as a result?]
+
+### To
+
+[What should they believe after reading, and how would that change their next decision?]
+
+## Why Now
+
+[What changed to make this matter today? For an evergreen idea, describe the recurring moment when it matters.]
+
+## Personal Authority
+
+[What did the writer witness, try or learn firsthand? Distinguish personal experience from research.]
+
+## Conventional Wisdom
+
+[What advice does the reader usually hear? Explain why it makes sense and where it works.]
+
+## Distinctive Contribution
+
+[What does the writer add to existing advice, including work that already agrees with them?]
+
+## Strongest Objection
+
+[State the most credible challenge in terms a skeptic would recognize.]
+
+### Response
+
+[Give the writer’s answer, including concessions and limits on the claim.]
+
+## Framework
+
+[Explain what the approved structure helps the reader do.]
+
+[Approved framework](./outline.md#framework)
+
+## Language
+
+- **[Key term]** — [Meaning in this article and any distinction worth preserving.]
+
+## Sources
+
+[Research and source notes](./outline.md#sources)
+```
+
+When no framework is approved, keep the heading, write “Prose only” and omit its link. If no special vocabulary is needed, write “Use ordinary language.” Use the brief as the source of truth for persuasive intent. Downstream skills should bring material changes to the writer for approval.
+
+#### File ownership and links
+
+- Save the brief in `idea.md`. When updating a legacy `## Angle`, preserve the approved meaning under `## Idea` and update the outline backlink to `#idea`.
+- In `outline.md`, include `[Editorial brief](./idea.md#idea)` and place linked research stories under `## Sources`. Label firsthand accounts **Writer interview** and separate documented findings from inference.
 - If approved, preserve the framework's logic, example, limit and reader benefit under `## Framework` in the same outline file as input for #73. Skip this section for prose or no fit. Preserve unrelated content. Flag conflicts with earlier approvals.
 - Check both anchors and relative links, avoid duplicate notes on resume and confirm existing content survived. Stop before choosing an article route, outlining sections or drafting prose. Create no separate interview, research or framework artifacts.
