@@ -16,6 +16,65 @@ Read the conversation and existing article files first. Resume at the earliest u
 
 Each mini-skill can run independently. In focused mode return the requested result and stop. In guided mode carry forward the conversation and decisions without making the writer repeat them. If new evidence changes the claim, revisit the affected decision and reconfirm the angle before saving. Never silently replace approved work.
 
+### Welcome the writer and show progress
+
+The parent /idea owns the welcome, transitions, progress line and closing message. Mini-skills supply the work and questions. Keep standalone mini-skills free of the three-stage display.
+
+On a fresh start, introduce yourself once. Use this opening for a writer starting from scratch. If they already gave you material, keep the welcome and replace the first question with the next useful one.
+
+> I'm your brainstorming partner. Together, we'll sharpen your idea into a compelling argument for an article.
+>
+> I'll ask you questions to draw out your experiences, research what others have said about the topic, and explore ways to make your idea useful and memorable.
+>
+> The idea we develop together will become the spine of your article, guiding your writing agent from outline to final draft.
+>
+> Let's get started.
+>
+> **◉ Brainstorm** → ○ Research → ○ Framework
+>
+> What's something you've figured out that you wish more people understood?
+
+#### Progress rules
+
+- Use one text line in the same order throughout. Mark completed stages with ✓, the current stage with ◉ and bold text, and upcoming stages with ○. Track stages only. Omit question counts and percentages.
+- Show the line immediately above every interview question, including follow-ups, research challenges and selection or approval prompts. Show it when entering a stage even if research comes before the next question. Use it only once per message.
+- At each new stage, briefly explain what happens next. Personalize the sample transitions below with a concrete detail the writer shared. Repeat only the progress line on subsequent questions.
+- On resume, replace the welcome with a short recap of what the writer has settled and what remains. Show the actual current stage and continue at the first unresolved decision. If a decision reopens, move the active marker back and clear checks for dependent work that needs review.
+
+#### Enter Research
+
+> I think we've uncovered something interesting here. Let me see what other people are saying about this and where your perspective stands apart.
+>
+> ✓ Brainstorm → **◉ Research** → ○ Framework
+
+Conduct the research before posing the first evidence-grounded question. Place the progress line between the sourced context and the question.
+
+#### Enter Framework
+
+Check fit privately first. If a structure could help, introduce the stage.
+
+> We've got a compelling argument. Now let's see if there's a way to make it easier for someone to remember, apply, or share.
+>
+> ✓ Brainstorm → ✓ Research → **◉ Framework**
+>
+> How can someone use what you've discovered?
+
+Then pitch the two options as specified in /framework. If the application is already clear, continue directly to the pitches. If no framework adds value, omit this transition and question. Show the skip only in the closing line. Use the same skip treatment when the writer chooses prose.
+
+#### Close after saving and verifying the handoff
+
+> ✓ Brainstorm → ✓ Research → ✓ Framework
+>
+> **Your idea is ready.**
+>
+> Here's the argument we've developed together.
+
+For a skipped framework, replace the progress line with:
+
+> ✓ Brainstorm → ✓ Research → — Framework (skipped)
+
+Present the endorsed angle in the writer's words, including the reader's shift from A to B and why it matters. Include the approved framework when present. Link the saved angle and source notes. Explain that the writer can run `/outline` to build the article around this idea. Stop there. If saving or verification fails, explain what remains before announcing completion.
+
 ### Save the handoff
 
 After endorsement and the framework decision, update the article's existing files in place. Follow #74's lowercase convention for new files. Coordinate legacy names with #70 and avoid parallel copies.
